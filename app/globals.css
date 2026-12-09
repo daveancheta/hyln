@@ -45,10 +45,8 @@ a { color: inherit; text-decoration: none; }
 .brand-mark { width: 160px; height: 66px; object-fit: contain; mix-blend-mode: screen; }
 .wordmark { font-size: 21px; font-weight: 700; letter-spacing: .25em; }
 .wordmark span { position: relative; top: -8px; margin-left: 2px; font-size: 8px; letter-spacing: 0; }
-.topbar nav { display: flex; gap: clamp(28px, 4.4vw, 68px); margin-left: auto; margin-right: 8vw; }
-.topbar nav a, .menu-link { color: rgba(255,255,255,.84); font-size: 12px; letter-spacing: .04em; transition: color .2s ease; }
-.topbar nav a:hover, .menu-link:hover { color: #fff; }
-.menu-link { display: flex; align-items: center; gap: 13px; }
+.login-button { display: inline-flex; min-width: 104px; height: 40px; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,.75); border-radius: 999px; color: #fff; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; transition: background .2s ease, color .2s ease; }
+.login-button:hover { color: #111; background: #fff; }
 .hero-content { display: flex; flex: 1; align-items: flex-end; justify-content: space-between; gap: 40px; padding: 70px 0 48px; }
 .hero-copy { max-width: 760px; }
 .eyebrow { display: flex; align-items: center; gap: 12px; margin-bottom: 25px; color: rgba(255,255,255,.79); font-size: 10px; font-weight: 600; letter-spacing: .19em; text-transform: uppercase; }
@@ -67,6 +65,15 @@ h1 em { font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
 .edition { text-align: center; }
 .bottom-bar a { display: flex; align-items: center; justify-self: end; gap: 10px; color: #fff; }
 
+.login-draft { min-height: 100svh; padding: 34px 5.2vw; color: #f5f4ef; background: radial-gradient(ellipse at 50% 42%, #263137 0%, #121719 47%, #080a0b 100%); }
+.login-back { display: inline-flex; align-items: center; color: rgba(255,255,255,.75); font-size: 12px; letter-spacing: .04em; }
+.login-back:hover { color: #fff; }
+.login-draft-card { display: flex; min-height: calc(100svh - 90px); flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.login-kicker { margin: 0 0 22px; color: rgba(255,255,255,.65); font-size: 10px; letter-spacing: .2em; }
+.login-draft-card h1 { font-size: clamp(54px, 8vw, 100px); }
+.login-draft-card h1 em { color: rgba(255,255,255,.76); }
+.login-note { max-width: 390px; margin: 25px 0 0; color: rgba(255,255,255,.68); font-size: 14px; line-height: 1.7; }
+
 @media (min-width: 1500px) { .landing { padding-right: 7vw; padding-left: 7vw; } }
 @media (max-width: 760px) {
   .landing { min-height: 100svh; padding: 25px 23px 20px; }
@@ -74,8 +81,7 @@ h1 em { font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
   .image-wash { background: linear-gradient(180deg, rgba(6,10,12,.52), rgba(7,10,11,.13) 34%, rgba(6,8,9,.8) 100%), linear-gradient(90deg, rgba(6,9,10,.3), transparent); }
   .wordmark { font-size: 18px; }
   .brand-mark { width: 112px; height: 48px; }
-  .topbar nav { display: none; }
-  .menu-link span { display: none; }
+  .login-button { min-width: 88px; height: 36px; font-size: 10px; }
   .hero-content { min-height: 0; flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 29px; padding: 70px 0 27px; }
   .eyebrow { margin-bottom: 20px; font-size: 8px; }
   h1 { font-size: clamp(58px, 15vw, 92px); }

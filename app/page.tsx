@@ -1,7 +1,5 @@
 import Image from "next/image";
-import { ArrowDownRight, ArrowRight, Menu } from "lucide-react";
-
-const links = ["Discover", "Routes", "Stories"];
+import { ArrowDownRight, ArrowRight } from "lucide-react";
 
 export default function Home() {
   return (
@@ -20,10 +18,7 @@ export default function Home() {
         <a className="brand-lockup" href="#home" aria-label="HYLN home">
           <span className="wordmark">HYLN.</span>
         </a>
-        <nav aria-label="Main navigation">
-          {links.map((link) => <a key={link} href={`#${link.toLowerCase()}`}>{link}</a>)}
-        </nav>
-        <a className="menu-link" href="#menu"><span>Menu</span><Menu size={18} strokeWidth={1.6} /></a>
+        <a className="login-button" href="/login">Log in</a>
       </header>
 
       <section className="hero-content" id="home">
