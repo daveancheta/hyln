@@ -14,38 +14,31 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "HikeMate | Discover Mountains. Find Your Trail.",
-    template: "%s | HikeMate",
+    default: "HYLN | Find Your Higher Ground",
+    template: "%s | HYLN",
   },
   description:
-    "Discover breathtaking mountains, explore interactive 3D terrain, find hiking buddies, organize group adventures, plan trips, track expenses, and connect with a community of outdoor explorers.",
-  applicationName: "HikeMate",
+    "Made for the miles that matter. Find your people, follow the feeling, and discover your higher ground with HYLN.",
+  applicationName: "HYLN",
   keywords: [
-    "HikeMate",
-    "hiking app",
-    "mountain exploration",
-    "hiking trails",
-    "find hiking buddies",
+    "HYLN",
+    "hiking",
+    "mountain adventures",
     "hiking community",
-    "hiking trip planner",
-    "3D mountain explorer",
-    "outdoor adventures",
-    "hiking events",
+    "outdoor exploration",
   ],
-  authors: [{ name: "HikeMate" }],
-  creator: "HikeMate",
+  authors: [{ name: "HYLN" }],
+  creator: "HYLN",
   openGraph: {
-    title: "HikeMate | Discover Mountains. Find Your Trail.",
-    description:
-      "Explore mountains, connect with fellow hikers, and plan your next outdoor adventure with HikeMate.",
-    siteName: "HikeMate",
+    title: "HYLN | Find Your Higher Ground",
+    description: "Made for the miles that matter. Find your people and follow the feeling.",
+    siteName: "HYLN",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "HikeMate | Discover Mountains. Find Your Trail.",
-    description:
-      "Find your trail, meet fellow adventurers, and explore the mountains with HikeMate.",
+    title: "HYLN | Find Your Higher Ground",
+    description: "Find your people. Follow the feeling. Discover your higher ground.",
   },
   robots: {
     index: true,
