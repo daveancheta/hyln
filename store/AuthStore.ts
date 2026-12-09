@@ -1,7 +1,5 @@
 import { create } from "zustand";
-import { createAuthClient } from "better-auth/client";
-
-const authClient = createAuthClient();
+import { authClient } from "@/lib/auth-client";
 
 interface AuthState {
     isAuthenticating: boolean;
