@@ -6,6 +6,7 @@ const authClient = createAuthClient();
 interface AuthState {
     isAuthenticating: boolean;
     googleSignIn: () => Promise<void>;
+    facebookSignIn: () => Promise<void>;
 }
 
 export const AuthStore = create<AuthState>((set) => ({
@@ -14,6 +15,12 @@ export const AuthStore = create<AuthState>((set) => ({
     googleSignIn: async () => {
         await authClient.signIn.social({
             provider: "google",
+        });
+    },
+
+    facebookSignIn: async () => {
+        await authClient.signIn.social({
+            provider: "facebook",
         });
     }
 }))

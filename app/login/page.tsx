@@ -16,7 +16,7 @@ function GoogleMark() {
 }
 
 export default function LoginDraft() {
-  const { isAuthenticating, googleSignIn } = AuthStore();
+  const { isAuthenticating, googleSignIn, facebookSignIn } = AuthStore();
   return (
     <main className="login-page">
       <section className="login-panel">
@@ -32,7 +32,7 @@ export default function LoginDraft() {
 
           <div className="provider-buttons">
             <button onClick={() => googleSignIn()} type="button" className="provider-button"><GoogleMark />Continue with Google</button>
-            <button type="button" className="provider-button"><span className="facebook-icon">f</span>Continue with Facebook</button>
+            <button onClick={() => facebookSignIn()} type="button" className="provider-button"><span className="facebook-icon">f</span>Continue with Facebook</button>
           </div>
 
           <div className="login-divider"><span />or continue with email<span /></div>
