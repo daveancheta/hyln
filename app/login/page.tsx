@@ -1,6 +1,8 @@
+"use client"
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
+import { AuthStore } from "@/store/AuthStore";
 
 function GoogleMark() {
   return (
@@ -14,6 +16,7 @@ function GoogleMark() {
 }
 
 export default function LoginDraft() {
+  const { isAuthenticating, googleSignIn } = AuthStore();
   return (
     <main className="login-page">
       <section className="login-panel">
@@ -28,7 +31,7 @@ export default function LoginDraft() {
           <p className="login-intro">Sign in to find your people and pick up where the trail left off.</p>
 
           <div className="provider-buttons">
-            <button type="button" className="provider-button"><GoogleMark />Continue with Google</button>
+            <button onClick={() => googleSignIn()} type="button" className="provider-button"><GoogleMark />Continue with Google</button>
             <button type="button" className="provider-button"><span className="facebook-icon">f</span>Continue with Facebook</button>
           </div>
 
